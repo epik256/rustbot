@@ -69,4 +69,6 @@ async def update_status():
         name='Server Offline (Check Later)'))
 
 keep_alive()
-client.run(os.getenv['TOKEN'])
+load_dotenv()
+client.run(os.getenv('TOKEN'))
+
