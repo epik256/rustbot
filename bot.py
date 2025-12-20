@@ -67,7 +67,7 @@ async def update_status():
     await client.change_presence(activity=discord.Game(
         name='Server Offline (Check Later)'))
 
-load_dotenv()
-client.run(os.getenv('TOKEN'))
+client.run(os.environ['TOKEN'])
+
 
 
