@@ -1,6 +1,5 @@
 import discord
 from discord.ext import tasks, commands
-from keep_alive import keep_alive
 import aiohttp
 import os
 import asyncio
@@ -68,7 +67,7 @@ async def update_status():
     await client.change_presence(activity=discord.Game(
         name='Server Offline (Check Later)'))
 
-keep_alive()
 load_dotenv()
 client.run(os.getenv('TOKEN'))
+
 
