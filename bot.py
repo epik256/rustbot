@@ -1,5 +1,6 @@
 import discord
 from discord.ext import tasks, commands
+from dotenv import load_dotenv
 from keep_alive import keep_alive
 import aiohttp
 import os
@@ -67,9 +68,11 @@ async def update_status():
     print('All retries failed. Server status set to offline.')
     await client.change_presence(activity=discord.Game(
         name='Server Offline (Check Later)'))
-
+load_dotenv()
+token = os.getenv('TOKEN')
 keep_alive()
-client.run(os.environ['TOKEN'])
+client.run(token)
+
 
 
 
