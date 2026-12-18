@@ -1,7 +1,6 @@
 import discord
-from discord.ext import tasks, commands
+from discord.ext import tasks
 from dotenv import load_dotenv
-from keep_alive import keep_alive
 import aiohttp
 import os
 import asyncio
@@ -70,7 +69,6 @@ async def update_status():
         name='Server Offline (Check Later)'))
 load_dotenv()
 token = os.getenv('TOKEN')
-keep_alive()
 client.run(token)
 
 
