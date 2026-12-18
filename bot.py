@@ -9,7 +9,7 @@ intents = discord.Intents.default()
 intents.members = True
 intents.presences = True
 
-client = commands.Bot(command_prefix='!', intents=intents)
+client = discord.Client(intents=intents)
 
 
 @client.event
